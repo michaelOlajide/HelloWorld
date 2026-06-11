@@ -1,0 +1,14 @@
+/Users/michael/Dotnet/ConsoleApp/HelloWorld/bin/Debug/net8.0/HelloWorld
+/Users/michael/Dotnet/ConsoleApp/HelloWorld/bin/Debug/net8.0/HelloWorld.deps.json
+/Users/michael/Dotnet/ConsoleApp/HelloWorld/bin/Debug/net8.0/HelloWorld.runtimeconfig.json
+/Users/michael/Dotnet/ConsoleApp/HelloWorld/bin/Debug/net8.0/HelloWorld.dll
+/Users/michael/Dotnet/ConsoleApp/HelloWorld/bin/Debug/net8.0/HelloWorld.pdb
+/Users/michael/Dotnet/ConsoleApp/HelloWorld/obj/Debug/net8.0/HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/Users/michael/Dotnet/ConsoleApp/HelloWorld/obj/Debug/net8.0/HelloWorld.AssemblyInfoInputs.cache
+/Users/michael/Dotnet/ConsoleApp/HelloWorld/obj/Debug/net8.0/HelloWorld.AssemblyInfo.cs
+/Users/michael/Dotnet/ConsoleApp/HelloWorld/obj/Debug/net8.0/HelloWorld.csproj.CoreCompileInputs.cache
+/Users/michael/Dotnet/ConsoleApp/HelloWorld/obj/Debug/net8.0/HelloWorld.dll
+/Users/michael/Dotnet/ConsoleApp/HelloWorld/obj/Debug/net8.0/refint/HelloWorld.dll
+/Users/michael/Dotnet/ConsoleApp/HelloWorld/obj/Debug/net8.0/HelloWorld.pdb
+/Users/michael/Dotnet/ConsoleApp/HelloWorld/obj/Debug/net8.0/HelloWorld.genruntimeconfig.cache
+/Users/michael/Dotnet/ConsoleApp/HelloWorld/obj/Debug/net8.0/ref/HelloWorld.dll
